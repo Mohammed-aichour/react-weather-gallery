@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/react-weather-gallery/static/css/main.cec1f66e.css",
-    "main.js": "/react-weather-gallery/static/js/main.ea2e1564.js",
+    "main.js": "/react-weather-gallery/static/js/main.cfb36c9f.js",
     "index.html": "/react-weather-gallery/index.html",
     "main.cec1f66e.css.map": "/react-weather-gallery/static/css/main.cec1f66e.css.map",
-    "main.ea2e1564.js.map": "/react-weather-gallery/static/js/main.ea2e1564.js.map"
+    "main.cfb36c9f.js.map": "/react-weather-gallery/static/js/main.cfb36c9f.js.map"
   },
   "entrypoints": [
     "static/css/main.cec1f66e.css",
-    "static/js/main.ea2e1564.js"
+    "static/js/main.cfb36c9f.js"
   ]
 }
