@@ -33,9 +33,15 @@ export function moroccoPhotoQuery(query) {
 
 export async function searchPhotos(query, page = 1) {
   if (!isPixabayConfigured()) {
-    throw new Error(
-      'Clé Pixabay manquante : ajoutez REACT_APP_PIXABAY_KEY dans .env.local (racine de myapp), puis redémarrez npm start.'
-    );
+    const q = String(query ?? '').trim().toLowerCase();
+    const matched = q
+      ? HOME_FALLBACK_PHOTOS.filter((p) => p.tags.toLowerCase().includes(q))
+      : HOME_FALLBACK_PHOTOS;
+    const hits = matched.length > 0 ? matched : HOME_FALLBACK_PHOTOS;
+    return {
+      hits,
+      totalHits: hits.length,
+    };
   }
   try {
     const { data } = await axios.get('https://pixabay.com/api/', {

@@ -95,65 +95,65 @@ export const HOME_FALLBACK_PHOTOS = [
     id: 'wm-chefchaouen',
     tags: 'Chefchaouen, Maroc',
     webformatURL:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Callej%C3%B3n_azul_Chefchaouen.jpg/640px-Callej%C3%B3n_azul_Chefchaouen.jpg',
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/CHEFCHAOUEN_KASBAH.jpg/330px-CHEFCHAOUEN_KASBAH.jpg',
     largeImageURL:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Callej%C3%B3n_azul_Chefchaouen.jpg/1280px-Callej%C3%B3n_azul_Chefchaouen.jpg',
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/CHEFCHAOUEN_KASBAH.jpg/960px-CHEFCHAOUEN_KASBAH.jpg',
   },
   {
     id: 'wm-marrakech',
     tags: 'Marrakech, Koutoubia',
     webformatURL:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Koutoubia_Mosque_and_Minaret_at_sunset%2C_Marrakesh%2C_Morocco.jpg/640px-Koutoubia_Mosque_and_Minaret_at_sunset%2C_Marrakesh%2C_Morocco.jpg',
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Kutubiyya_Mosque%2C_2010.jpg/330px-Kutubiyya_Mosque%2C_2010.jpg',
     largeImageURL:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Koutoubia_Mosque_and_Minaret_at_sunset%2C_Marrakesh%2C_Morocco.jpg/1280px-Koutoubia_Mosque_and_Minaret_at_sunset%2C_Marrakesh%2C_Morocco.jpg',
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Kutubiyya_Mosque%2C_2010.jpg/960px-Kutubiyya_Mosque%2C_2010.jpg',
   },
   {
     id: 'wm-sahara',
     tags: 'Sahara, Merzouga',
     webformatURL:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Erg_Chebbi%2C_Merzouga%2C_Morocco.jpg/640px-Erg_Chebbi%2C_Merzouga%2C_Morocco.jpg',
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Erg_Chebbi_pano.jpg/330px-Erg_Chebbi_pano.jpg',
     largeImageURL:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Erg_Chebbi%2C_Merzouga%2C_Morocco.jpg/1280px-Erg_Chebbi%2C_Merzouga%2C_Morocco.jpg',
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Erg_Chebbi_pano.jpg/960px-Erg_Chebbi_pano.jpg',
   },
   {
     id: 'wm-casablanca',
     tags: 'Casablanca, Mosquée Hassan II',
     webformatURL:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Hassan_II_mosque_Casablanca_morning.JPG/640px-Hassan_II_mosque_Casablanca_morning.JPG',
+      'https://thumb.wikimedia.org/wikipedia/fr/thumb/f/fc/Mosqu%C3%A9e_Hassan_II_-_2016-04-13.jpg/330px-Mosqu%C3%A9e_Hassan_II_-_2016-04-13.jpg',
     largeImageURL:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Hassan_II_mosque_Casablanca_morning.JPG/1280px-Hassan_II_mosque_Casablanca_morning.JPG',
+      'https://thumb.wikimedia.org/wikipedia/fr/thumb/f/fc/Mosqu%C3%A9e_Hassan_II_-_2016-04-13.jpg/960px-Mosqu%C3%A9e_Hassan_II_-_2016-04-13.jpg',
   },
   {
     id: 'wm-fes',
     tags: 'Fès, médina',
     webformatURL:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Fes_Medina.jpg/640px-Fes_Medina.jpg',
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/University_karaouiyine_fes.jpg/330px-University_karaouiyine_fes.jpg',
     largeImageURL:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Fes_Medina.jpg/1280px-Fes_Medina.jpg',
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/University_karaouiyine_fes.jpg/960px-University_karaouiyine_fes.jpg',
   },
   {
     id: 'wm-essaouira',
     tags: 'Essaouira, port',
     webformatURL:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Essaouira_harbour%2C_Morocco.jpg/640px-Essaouira_harbour%2C_Morocco.jpg',
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Essaouira_Atlantic.jpg/330px-Essaouira_Atlantic.jpg',
     largeImageURL:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Essaouira_harbour%2C_Morocco.jpg/1280px-Essaouira_harbour%2C_Morocco.jpg',
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Essaouira_Atlantic.jpg/960px-Essaouira_Atlantic.jpg',
   },
   {
     id: 'wm-atlas',
     tags: 'Atlas, montagnes',
     webformatURL:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/High_Atlas%2C_Morocco.jpg/640px-High_Atlas%2C_Morocco.jpg',
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Les_monts_Atlas.png/330px-Les_monts_Atlas.png',
     largeImageURL:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/High_Atlas%2C_Morocco.jpg/1280px-High_Atlas%2C_Morocco.jpg',
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Les_monts_Atlas.png/960px-Les_monts_Atlas.png',
   },
   {
     id: 'wm-the',
     tags: 'Thé à la menthe, Maroc',
     webformatURL:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Mint_tea_Morocco.jpg/640px-Mint_tea_Morocco.jpg',
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Moroccan_cups_of_tea_with_ment.jpg/330px-Moroccan_cups_of_tea_with_ment.jpg',
     largeImageURL:
-      'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Mint_tea_Morocco.jpg/1280px-Mint_tea_Morocco.jpg',
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Moroccan_cups_of_tea_with_ment.jpg/960px-Moroccan_cups_of_tea_with_ment.jpg',
   },
 ];
 
